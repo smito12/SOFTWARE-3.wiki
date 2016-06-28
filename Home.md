@@ -33,4 +33,4 @@ El lenguaje de programación que se utilizara es el lenguaje lua.
 ## 3.	Herramienta de desarrollo:
 Se utilizara Corona SDK.
 
-Nombre:Jhonatan Smith Zea Huaman
+## Nombre:Jhonatan Smith Zea Huaman
